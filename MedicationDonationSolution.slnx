@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/ApplicationCoreLayer/">
+    <Project Path="MedicationDonation.Domain/Domain.csproj" />
+    <Project Path="MedicationDonation.Service/Service.csproj" />
+    <Project Path="MedicationDonation.ServiceAbstraction/ServiceAbstraction.csproj" />
+  </Folder>
+  <Folder Name="/InfrastructureLayer/">
+    <Project Path="Presistance/Presistance.csproj" />
+  </Folder>
+  <Folder Name="/PresentationLayer/">
+    <Project Path="MedicationDonation/MedicationDonationWeb.csproj" />
+    <Project Path="Presentation/Presentation.csproj" />
+  </Folder>
+  <Project Path="Shared/Shared.csproj" />
+</Solution>

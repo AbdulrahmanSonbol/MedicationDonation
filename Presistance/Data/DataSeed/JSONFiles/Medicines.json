@@ -1,0 +1,632 @@
+[
+  {
+    "Name": "Panadol Advance 01",
+    "Description": "مسكن فعال جداً للصداع وآلام الجسم وخافض للحرارة.",
+    "Quantity": 100,
+    "PictureUrl": "https://api.med.com/p1.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-01-01T00:00:00"
+  },
+  {
+    "Name": "Augmentin 1gm 02",
+    "Description": "مضاد حيوي قوي وواسع المدى لعلاج الالتهابات البكتيرية.",
+    "Quantity": 50,
+    "PictureUrl": "https://api.med.com/a2.jpg",
+    "MedicationCategory": "Antibiotics",
+    "Form": "Tablets",
+    "ExpiryDate": "2026-06-15T00:00:00"
+  },
+  {
+    "Name": "Gaviscon Liquid 03",
+    "Description": "شراب لعلاج الحموضة وحرقان المعدة والارتجاع المريئي.",
+    "Quantity": 30,
+    "PictureUrl": "https://api.med.com/g3.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Syrup",
+    "ExpiryDate": "2026-12-30T00:00:00"
+  },
+  {
+    "Name": "Voltaren Emulgel 04",
+    "Description": "مسكن موضعي لآلام العظام والمفاصل والتهابات العضلات.",
+    "Quantity": 45,
+    "PictureUrl": "https://api.med.com/v4.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Topical",
+    "ExpiryDate": "2027-03-10T00:00:00"
+  },
+  {
+    "Name": "Zyrtec 10mg 05",
+    "Description": "مضاد للهيستامين لعلاج أعراض الحساسية والرشح والزكام.",
+    "Quantity": 80,
+    "PictureUrl": "https://api.med.com/z5.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Tablets",
+    "ExpiryDate": "2028-01-01T00:00:00"
+  },
+  {
+    "Name": "Centrum Lutein 06",
+    "Description": "مكمل غذائي يحتوي على فيتامينات ومعادن لتعزيز الصحة العامة.",
+    "Quantity": 60,
+    "PictureUrl": "https://api.med.com/c6.jpg",
+    "MedicationCategory": "VitaminsAndSupplements",
+    "Form": "Tablets",
+    "ExpiryDate": "2028-05-20T00:00:00"
+  },
+  {
+    "Name": "Concor 5mg 07",
+    "Description": "لعلاج ارتفاع ضغط الدم وتنظيم ضربات القلب غير المنتظمة.",
+    "Quantity": 40,
+    "PictureUrl": "https://api.med.com/co7.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-11-11T00:00:00"
+  },
+  {
+    "Name": "Neurobion Amp 08",
+    "Description": "حقن فيتامين ب مركب لتقوية الأعصاب وعلاج الأنيميا.",
+    "Quantity": 20,
+    "PictureUrl": "https://api.med.com/n8.jpg",
+    "MedicationCategory": "VitaminsAndSupplements",
+    "Form": "Injections",
+    "ExpiryDate": "2026-09-01T00:00:00"
+  },
+  {
+    "Name": "Otrivin Spray 09",
+    "Description": "بخاخ للأنف لإزالة الاحتقان وتحسين التنفس بشكل سريع.",
+    "Quantity": 25,
+    "PictureUrl": "https://api.med.com/o9.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Spray",
+    "ExpiryDate": "2025-12-25T00:00:00"
+  },
+  {
+    "Name": "Betadine Sol 10",
+    "Description": "محلول مطهر للجروح وقتل البكتيريا ومنع تلوث الإصابات.",
+    "Quantity": 35,
+    "PictureUrl": "https://api.med.com/b10.jpg",
+    "MedicationCategory": "FirstAid",
+    "Form": "Topical",
+    "ExpiryDate": "2027-08-15T00:00:00"
+  },
+  {
+    "Name": "Brufen 400 11",
+    "Description": "مسكن للألم ومضاد للالتهابات خافض للحرارة بشكل فعال.",
+    "Quantity": 90,
+    "PictureUrl": "https://api.med.com/br11.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Tablets",
+    "ExpiryDate": "2026-10-05T00:00:00"
+  },
+  {
+    "Name": "Cataflam 50 12",
+    "Description": "مسكن قوي لآلام الأسنان والمفاصل وآلام الدورة الشهرية.",
+    "Quantity": 70,
+    "PictureUrl": "https://api.med.com/ca12.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-02-14T00:00:00"
+  },
+  {
+    "Name": "Controloc 40 13",
+    "Description": "يعالج قرحة المعدة والتهاب المريء ويحمي من الحموضة.",
+    "Quantity": 55,
+    "PictureUrl": "https://api.med.com/con13.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Tablets",
+    "ExpiryDate": "2028-06-30T00:00:00"
+  },
+  {
+    "Name": "Nexium 20 14",
+    "Description": "مثبط لمضخة البروتون لعلاج مشاكل الجهاز الهضمي المزمنة.",
+    "Quantity": 30,
+    "PictureUrl": "https://api.med.com/n14.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-09-20T00:00:00"
+  },
+  {
+    "Name": "Amaryl 2mg 15",
+    "Description": "دواء لعلاج السكري من النوع الثاني وتنظيم مستوى السكر.",
+    "Quantity": 40,
+    "PictureUrl": "https://api.med.com/am15.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-12-01T00:00:00"
+  },
+  {
+    "Name": "Glucophage 16",
+    "Description": "منظم للسكر في الدم ويساعد في تحسين حساسية الأنسولين.",
+    "Quantity": 110,
+    "PictureUrl": "https://api.med.com/g16.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Tablets",
+    "ExpiryDate": "2028-03-01T00:00:00"
+  },
+  {
+    "Name": "Fucidin Cream 17",
+    "Description": "مضاد حيوي موضعي لعلاج الالتهابات الجلدية والخراجات.",
+    "Quantity": 15,
+    "PictureUrl": "https://api.med.com/f17.jpg",
+    "MedicationCategory": "Dermatological",
+    "Form": "Topical",
+    "ExpiryDate": "2026-05-12T00:00:00"
+  },
+  {
+    "Name": "Prospan Syrup 18",
+    "Description": "شراب طبيعي من ورق اللبلاب لعلاج الكحة وطارد للبلغم.",
+    "Quantity": 22,
+    "PictureUrl": "https://api.med.com/p18.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Syrup",
+    "ExpiryDate": "2026-08-20T00:00:00"
+  },
+  {
+    "Name": "Euthyrox 50 19",
+    "Description": "هرمون بديل لعلاج قصور الغدة الدرقية وتنظيم التمثيل الغذائي.",
+    "Quantity": 65,
+    "PictureUrl": "https://api.med.com/e19.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Tablets",
+    "ExpiryDate": "2028-10-10T00:00:00"
+  },
+  {
+    "Name": "Ventolin Inhaler 20",
+    "Description": "موسع للشعب الهوائية يستخدم لمرضى الربو وضيق التنفس.",
+    "Quantity": 33,
+    "PictureUrl": "https://api.med.com/v20.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Spray",
+    "ExpiryDate": "2026-11-15T00:00:00"
+  },
+  {
+    "Name": "Daflon 500mg",
+    "Description": "علاج فعال لتقوية الأوعية الدموية وحماية الأوردة من الالتهابات.",
+    "Quantity": 40,
+    "PictureUrl": "https://api.med.com/d21.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-08-20T00:00:00"
+  },
+  {
+    "Name": "Motilium 10mg",
+    "Description": "منظم لحركة الأمعاء ويستخدم لعلاج الغثيان والقيء بشكل سريع.",
+    "Quantity": 60,
+    "PictureUrl": "https://api.med.com/m22.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Tablets",
+    "ExpiryDate": "2026-11-05T00:00:00"
+  },
+  {
+    "Name": "Strefen Lozenge",
+    "Description": "أقراص استحلاب قوية لتسكين آلام الحلق الشديدة والتهاب اللوزتين.",
+    "Quantity": 35,
+    "PictureUrl": "https://api.med.com/s23.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-02-28T00:00:00"
+  },
+  {
+    "Name": "Zinnat 500mg",
+    "Description": "مضاد حيوي واسع المدى لعلاج عدوى الجهاز التنفسي والتهاب الأذن.",
+    "Quantity": 14,
+    "PictureUrl": "https://api.med.com/z24.jpg",
+    "MedicationCategory": "Antibiotics",
+    "Form": "Tablets",
+    "ExpiryDate": "2026-04-18T00:00:00"
+  },
+  {
+    "Name": "Aspirin Protect",
+    "Description": "يستخدم للوقاية من التجلطات وحماية القلب والأوعية الدموية.",
+    "Quantity": 100,
+    "PictureUrl": "https://api.med.com/as25.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Tablets",
+    "ExpiryDate": "2028-09-12T00:00:00"
+  },
+  {
+    "Name": "Doliprane 1000",
+    "Description": "مسكن باراسيتامول قوي بتركيز عالٍ لعلاج الحموضة والآلام الحادة.",
+    "Quantity": 120,
+    "PictureUrl": "https://api.med.com/do26.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-10-30T00:00:00"
+  },
+  {
+    "Name": "Mucosolvan Syrup",
+    "Description": "شراب مذيب للبلغم يساعد في تنظيف الشعب الهوائية وتسهيل التنفس.",
+    "Quantity": 25,
+    "PictureUrl": "https://api.med.com/mu27.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Syrup",
+    "ExpiryDate": "2026-07-15T00:00:00"
+  },
+  {
+    "Name": "Bepanthen Oint",
+    "Description": "مرهم مرطب وملطف للجلد ويساعد في التئام الجروح والالتهابات.",
+    "Quantity": 45,
+    "PictureUrl": "https://api.med.com/be28.jpg",
+    "MedicationCategory": "Dermatological",
+    "Form": "Topical",
+    "ExpiryDate": "2027-12-05T00:00:00"
+  },
+  {
+    "Name": "Visine Drops",
+    "Description": "نقط للعين تعمل على إزالة الاحمرار والتهيج الناتج عن الحساسية.",
+    "Quantity": 20,
+    "PictureUrl": "https://api.med.com/vi29.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Drops",
+    "ExpiryDate": "2025-11-20T00:00:00"
+  },
+  {
+    "Name": "Vi-Daylin Syrup",
+    "Description": "فيتامينات متعددة للأطفال لتعزيز المناعة والنمو الصحي السليم.",
+    "Quantity": 18,
+    "PictureUrl": "https://api.med.com/vy30.jpg",
+    "MedicationCategory": "PediatricMedicines",
+    "Form": "Syrup",
+    "ExpiryDate": "2026-03-10T00:00:00"
+  },
+  {
+    "Name": "Solpadeine Sol",
+    "Description": "أقراص فوارة مسكنة قوية جداً للصداع النصفي وآلام الظهر والأسنان.",
+    "Quantity": 50,
+    "PictureUrl": "https://api.med.com/so31.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Effervescent",
+    "ExpiryDate": "2027-05-15T00:00:00"
+  },
+  {
+    "Name": "Flagyl 500mg",
+    "Description": "مطهر معوي ومضاد للطفيليات والبكتيريا اللاهوائية في الجسم.",
+    "Quantity": 40,
+    "PictureUrl": "https://api.med.com/fl32.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Tablets",
+    "ExpiryDate": "2026-10-25T00:00:00"
+  },
+  {
+    "Name": "Canesten Cream",
+    "Description": "كريم مضاد للفطريات الجلدية يعالج التينيا والتهابات القدم الرياضي.",
+    "Quantity": 30,
+    "PictureUrl": "https://api.med.com/ca33.jpg",
+    "MedicationCategory": "Dermatological",
+    "Form": "Topical",
+    "ExpiryDate": "2027-01-14T00:00:00"
+  },
+  {
+    "Name": "Durextend Patch",
+    "Description": "لاصقة طبية ممتدة المفعول لتسكين آلام العضلات والظهر والرقبة.",
+    "Quantity": 15,
+    "PictureUrl": "https://api.med.com/du34.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Patches",
+    "ExpiryDate": "2026-12-01T00:00:00"
+  },
+  {
+    "Name": "Claritine 10mg",
+    "Description": "مضاد حساسية لا يسبب النعاس، فعال للرشح وحكة الأنف والعين.",
+    "Quantity": 75,
+    "PictureUrl": "https://api.med.com/cl35.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Tablets",
+    "ExpiryDate": "2028-04-05T00:00:00"
+  },
+  {
+    "Name": "Gyno-Pevaril",
+    "Description": "تحاميل (لبوس) مهبلية لعلاج الالتهابات الفطرية بفاعلية عالية.",
+    "Quantity": 12,
+    "PictureUrl": "https://api.med.com/gy36.jpg",
+    "MedicationCategory": "Other",
+    "Form": "Suppositories",
+    "ExpiryDate": "2026-08-18T00:00:00"
+  },
+  {
+    "Name": "Elica Cream",
+    "Description": "كريم كورتيزون موضعي لعلاج الإكزيما والتهابات الجلد والحكة.",
+    "Quantity": 22,
+    "PictureUrl": "https://api.med.com/el37.jpg",
+    "MedicationCategory": "Dermatological",
+    "Form": "Topical",
+    "ExpiryDate": "2026-02-10T00:00:00"
+  },
+  {
+    "Name": "Maalox Plus",
+    "Description": "أقراص للمضغ لعلاج الحموضة والانتفاخ وطرد الغازات من الأمعاء.",
+    "Quantity": 48,
+    "PictureUrl": "https://api.med.com/ma38.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-09-22T00:00:00"
+  },
+  {
+    "Name": "Hylo-Comod",
+    "Description": "قطرة مرطبة للعين لعلاج الجفاف الناتج عن استخدام العدسات والشاشات.",
+    "Quantity": 28,
+    "PictureUrl": "https://api.med.com/hy39.jpg",
+    "MedicationCategory": "Other",
+    "Form": "Drops",
+    "ExpiryDate": "2026-11-30T00:00:00"
+  },
+  {
+    "Name": "Supradyn Multi",
+    "Description": "كبسولات فيتامينات ومعادن قوية تمد الجسم بالطاقة والنشاط اليومي.",
+    "Quantity": 90,
+    "PictureUrl": "https://api.med.com/su40.jpg",
+    "MedicationCategory": "VitaminsAndSupplements",
+    "Form": "Capsules",
+    "ExpiryDate": "2028-06-15T00:00:00"
+  },
+  {
+    "Name": "Clexane 40mg",
+    "Description": "حقن للوقاية من تجلطات الدم خاصة بعد العمليات الجراحية وحالات الحمل.",
+    "Quantity": 10,
+    "PictureUrl": "https://api.med.com/cl41.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Injections",
+    "ExpiryDate": "2026-09-15T00:00:00"
+  },
+  {
+    "Name": "Adol 500mg",
+    "Description": "باراسيتامول خفيف على المعدة لعلاج آلام الصداع البسيطة والرشح.",
+    "Quantity": 150,
+    "PictureUrl": "https://api.med.com/ad42.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-12-10T00:00:00"
+  },
+  {
+    "Name": "Spasmo-Canulase",
+    "Description": "كبسولات لعلاج عسر الهضم والانتفاخ المصاحب للقولون العصبي.",
+    "Quantity": 30,
+    "PictureUrl": "https://api.med.com/sp43.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Capsules",
+    "ExpiryDate": "2026-08-01T00:00:00"
+  },
+  {
+    "Name": "Dermovate Oint",
+    "Description": "مرهم قوي لعلاج حالات الصدفية والإكزيما الشديدة تحت إشراف طبي.",
+    "Quantity": 15,
+    "PictureUrl": "https://api.med.com/de44.jpg",
+    "MedicationCategory": "Dermatological",
+    "Form": "Topical",
+    "ExpiryDate": "2026-05-20T00:00:00"
+  },
+  {
+    "Name": "Xalatan Drops",
+    "Description": "نقط لعلاج ضغط العين المرتفع وحماية العصب البصري من التلف.",
+    "Quantity": 5,
+    "PictureUrl": "https://api.med.com/xa45.jpg",
+    "MedicationCategory": "Other",
+    "Form": "Drops",
+    "ExpiryDate": "2026-11-11T00:00:00"
+  },
+  {
+    "Name": "Mucosol Syrup",
+    "Description": "شراب فعال جداً في طرد البلغم وتهدئة الكحة الرطبة للبالغين.",
+    "Quantity": 20,
+    "PictureUrl": "https://api.med.com/mu46.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Syrup",
+    "ExpiryDate": "2026-03-30T00:00:00"
+  },
+  {
+    "Name": "Oral-B Mouthwash",
+    "Description": "محلول طبي لتعقيم الفم واللثة ومنع تكوّن طبقة الجير والبكتيريا.",
+    "Quantity": 12,
+    "PictureUrl": "https://api.med.com/or47.jpg",
+    "MedicationCategory": "FirstAid",
+    "Form": "Other",
+    "ExpiryDate": "2027-01-15T00:00:00"
+  },
+  {
+    "Name": "Feroglobin Cap",
+    "Description": "مكمل غذائي غني بالحديد والفيتامينات لعلاج حالات فقر الدم والأنيميا.",
+    "Quantity": 60,
+    "PictureUrl": "https://api.med.com/fe48.jpg",
+    "MedicationCategory": "VitaminsAndSupplements",
+    "Form": "Capsules",
+    "ExpiryDate": "2028-02-28T00:00:00"
+  },
+  {
+    "Name": "Rivo 75mg",
+    "Description": "أقراص أسبرين بتركيز منخفض لحماية القلب من التجلطات اليومية.",
+    "Quantity": 200,
+    "PictureUrl": "https://api.med.com/ri49.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-10-05T00:00:00"
+  },
+  {
+    "Name": "Telfast 180mg",
+    "Description": "مضاد حساسية قوي جداً لعلاج أعراض الأرتيكاريا وحساسية الجيوب الأنفية.",
+    "Quantity": 30,
+    "PictureUrl": "https://api.med.com/te50.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-06-22T00:00:00"
+  },
+  {
+    "Name": "Duphalac Syrup",
+    "Description": "شراب ملين لعلاج الإمساك المزمن وآمن جداً للاستخدام طويل الأمد.",
+    "Quantity": 10,
+    "PictureUrl": "https://api.med.com/du51.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Syrup",
+    "ExpiryDate": "2026-12-15T00:00:00"
+  },
+  {
+    "Name": "Polyspectra Gtt",
+    "Description": "نقط مضاد حيوي واسع المدى لعلاج التهابات العين والأذن البكتيرية.",
+    "Quantity": 25,
+    "PictureUrl": "https://api.med.com/po52.jpg",
+    "MedicationCategory": "Antibiotics",
+    "Form": "Drops",
+    "ExpiryDate": "2026-07-07T00:00:00"
+  },
+  {
+    "Name": "Cal-Mag-Zinc",
+    "Description": "مكمل غذائي يحتوي على الكالسيوم والمغنيسيوم لتقوية العظام والأعصاب.",
+    "Quantity": 45,
+    "PictureUrl": "https://api.med.com/ca53.jpg",
+    "MedicationCategory": "VitaminsAndSupplements",
+    "Form": "Tablets",
+    "ExpiryDate": "2028-04-12T00:00:00"
+  },
+  {
+    "Name": "Diclofenac Gel",
+    "Description": "جيل مسكن للآلام الروماتيزمية وآلام الظهر والرقبة والالتواءات.",
+    "Quantity": 40,
+    "PictureUrl": "https://api.med.com/di54.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Topical",
+    "ExpiryDate": "2027-03-20T00:00:00"
+  },
+  {
+    "Name": "Elocom Lotion",
+    "Description": "لوشن موضعي لعلاج التهابات فروة الرأس والحكة الجلدية الشديدة.",
+    "Quantity": 18,
+    "PictureUrl": "https://api.med.com/el55.jpg",
+    "MedicationCategory": "Dermatological",
+    "Form": "Topical",
+    "ExpiryDate": "2026-09-01T00:00:00"
+  },
+  {
+    "Name": "Imodium 2mg",
+    "Description": "أقراص فعالة جداً في وقف حالات الإسهال الحادة بشكل سريع.",
+    "Quantity": 24,
+    "PictureUrl": "https://api.med.com/im56.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Capsules",
+    "ExpiryDate": "2027-05-30T00:00:00"
+  },
+  {
+    "Name": "Kwell Anti-Lice",
+    "Description": "شامبو علاجي للقضاء على حشرات الرأس للأطفال والكبار بفاعلية.",
+    "Quantity": 20,
+    "PictureUrl": "https://api.med.com/kw57.jpg",
+    "MedicationCategory": "PediatricMedicines",
+    "Form": "Other",
+    "ExpiryDate": "2026-02-14T00:00:00"
+  },
+  {
+    "Name": "Loperamide Cap",
+    "Description": "علاج سريع المفعول لحالات النزلات المعوية المصحوبة بإسهال شديد.",
+    "Quantity": 36,
+    "PictureUrl": "https://api.med.com/lo58.jpg",
+    "MedicationCategory": "Gastrointestinal",
+    "Form": "Capsules",
+    "ExpiryDate": "2027-11-20T00:00:00"
+  },
+  {
+    "Name": "Magnesium Plus",
+    "Description": "فوار لعلاج نقص المغنيسيوم وتشنجات العضلات وتحسين النوم.",
+    "Quantity": 50,
+    "PictureUrl": "https://api.med.com/ma59.jpg",
+    "MedicationCategory": "VitaminsAndSupplements",
+    "Form": "Effervescent",
+    "ExpiryDate": "2028-08-10T00:00:00"
+  },
+  {
+    "Name": "Nizoral Shampoo",
+    "Description": "شامبو مضاد للفطريات يستخدم لعلاج قشرة الرأس والتهاب الجلد الدهني.",
+    "Quantity": 15,
+    "PictureUrl": "https://api.med.com/ni60.jpg",
+    "MedicationCategory": "Dermatological",
+    "Form": "Other",
+    "ExpiryDate": "2026-10-30T00:00:00"
+  },
+  {
+    "Name": "Ospamox 500mg",
+    "Description": "مضاد حيوي (أموكسيسيلين) لعلاج العدوى البسيطة والمتوسطة بالجسم.",
+    "Quantity": 28,
+    "PictureUrl": "https://api.med.com/os61.jpg",
+    "MedicationCategory": "Antibiotics",
+    "Form": "Tablets",
+    "ExpiryDate": "2026-04-25T00:00:00"
+  },
+  {
+    "Name": "Plavix 75mg",
+    "Description": "دواء لمنع تجلط الصفائح الدموية وحماية المرضى من السكتات الدماغية.",
+    "Quantity": 28,
+    "PictureUrl": "https://api.med.com/pl62.jpg",
+    "MedicationCategory": "ChronicDiseases",
+    "Form": "Tablets",
+    "ExpiryDate": "2027-09-12T00:00:00"
+  },
+  {
+    "Name": "Quibron-T Cap",
+    "Description": "موسع للشعب الهوائية يستخدم لعلاج حالات الربو والتهاب الشعب المزمن.",
+    "Quantity": 40,
+    "PictureUrl": "https://api.med.com/qu63.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Capsules",
+    "ExpiryDate": "2026-12-05T00:00:00"
+  },
+  {
+    "Name": "Rulid 150mg",
+    "Description": "مضاد حيوي قوي لعلاج التهابات الجهاز التنفسي والجلد والمسالك.",
+    "Quantity": 10,
+    "PictureUrl": "https://api.med.com/ru64.jpg",
+    "MedicationCategory": "Antibiotics",
+    "Form": "Tablets",
+    "ExpiryDate": "2026-01-20T00:00:00"
+  },
+  {
+    "Name": "Sintegra Cream",
+    "Description": "كريم مرطب طبي لإعادة بناء حاجز البشرة المتضرر من الجفاف الشديد.",
+    "Quantity": 33,
+    "PictureUrl": "https://api.med.com/si65.jpg",
+    "MedicationCategory": "Dermatological",
+    "Form": "Topical",
+    "ExpiryDate": "2027-07-15T00:00:00"
+  },
+  {
+    "Name": "Tusskan Syrup",
+    "Description": "شراب مهدئ للسعال الجاف وطارد للبلغم بتركيبة متوازنة وفعالة.",
+    "Quantity": 15,
+    "PictureUrl": "https://api.med.com/tu66.jpg",
+    "MedicationCategory": "RespiratoryAndAllergy",
+    "Form": "Syrup",
+    "ExpiryDate": "2026-06-30T00:00:00"
+  },
+  {
+    "Name": "Urisol Sachet",
+    "Description": "فوار مطهر للمسالك البولية ويساعد في تقليل الأملاح والصديد.",
+    "Quantity": 60,
+    "PictureUrl": "https://api.med.com/ur67.jpg",
+    "MedicationCategory": "Other",
+    "Form": "Effervescent",
+    "ExpiryDate": "2027-03-10T00:00:00"
+  },
+  {
+    "Name": "Vibramycin Cap",
+    "Description": "مضاد حيوي يستخدم لعلاج حب الشباب الشديد والتهابات الحوض بفاعلية.",
+    "Quantity": 10,
+    "PictureUrl": "https://api.med.com/vi68.jpg",
+    "MedicationCategory": "Antibiotics",
+    "Form": "Capsules",
+    "ExpiryDate": "2026-10-15T00:00:00"
+  },
+  {
+    "Name": "Wintogeno Oint",
+    "Description": "مرهم مسكن حراري لعلاج آلام البرد في العظام والشد العضلي الشديد.",
+    "Quantity": 25,
+    "PictureUrl": "https://api.med.com/wi69.jpg",
+    "MedicationCategory": "AnalgesicsAndAntipyretics",
+    "Form": "Topical",
+    "ExpiryDate": "2027-04-05T00:00:00"
+  },
+  {
+    "Name": "Xilone Syrup",
+    "Description": "شراب يحتوي على كورتيزون لعلاج حالات الحساسية والالتهابات الشديدة.",
+    "Quantity": 10,
+    "PictureUrl": "https://api.med.com/xi70.jpg",
+    "MedicationCategory": "PediatricMedicines",
+    "Form": "Syrup",
+    "ExpiryDate": "2025-12-12T00:00:00"
+  }
+]
