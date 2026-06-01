@@ -46,7 +46,6 @@ namespace MedicationDonation
             builder.Services.AddDbContext<MedicineDBContext>(options =>
 
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"))
-
             );
 
             // 2- Data Initializer & 14- key
