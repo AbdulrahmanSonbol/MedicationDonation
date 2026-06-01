@@ -22,15 +22,16 @@ namespace Domain.Entities.MedicationModule
         [Range(1, int.MaxValue)]
         public int Quantity { get; set; }
 
+        [Column(TypeName = "decimal(18,2)")]
+        public decimal Price { get; set; }
         [Url]
         public string PictureUrl { get; set; } = default!;
-
+        public bool IsDeleted { get; set; } = false;
         public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
         public MedicationCategory MedicationCategory { get; set; } = MedicationCategory.Other;
         public MedicineStatus MedicineStatus { get; set; } = MedicineStatus.Available;
         public DateTime ExpiryDate { get; set; }
         public MedicineForm Form { get; set; } = MedicineForm.Other;
-        public bool IsDeleted { get; set; } = false;
 
         [NotMapped]
         public ExpiryStatus ExpiryStatus

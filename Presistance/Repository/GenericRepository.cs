@@ -49,5 +49,12 @@ namespace Presistance.Repository
 
         public void Update(TEntity entity) => _dbContext.Set<TEntity>().Update(entity);
 
+        public async Task<TEntity?> GetEntityWithSpecAsync(ISpecifications<TEntity, TKey> specifications)
+        {
+            var query = SpecificationsEvaluator.CreateQuery(_dbContext.Set<TEntity>(), specifications);
+            return await query.FirstOrDefaultAsync();
+        }
+
+       
     }
 }

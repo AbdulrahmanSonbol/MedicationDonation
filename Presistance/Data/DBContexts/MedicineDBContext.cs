@@ -26,7 +26,8 @@ namespace Presistance.Data.DBContexts
         #region DBSet
         
         public DbSet <Medicine> Medicines { get; set; }
-
+        public DbSet<Request> Requests { get; set; }
+        public DbSet<Donation> Donations { get; set; }
 
         #endregion
 

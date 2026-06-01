@@ -1,5 +1,5 @@
 ﻿using AutoMapper;
-using Domain.Entities.Enums.BasketModule;
+using Domain.BasketModule;
 using Shared.DataTransferObject.BasketDTOs;
 using System;
 using System.Collections.Generic;

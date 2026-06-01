@@ -1,6 +1,7 @@
 ﻿using Domain.Contracts;
 using Domain.Entities;
 using Domain.Entities.MedicationModule;
+using Domain.Entities.OrderModule;
 using Microsoft.EntityFrameworkCore;
 using Presistance.Data.DBContexts;
 using System;
@@ -20,17 +21,28 @@ namespace Presistance.Data.DataSeed
         {
             _dbContext = dbContext;
         }
+
         public async Task InitializeAsync()
         {
             try
             {
                 var hasMedicine = await _dbContext.Medicines.AnyAsync();
+                var hasDeliveryMethod = await _dbContext.Set<DelivryMethod>().AnyAsync();
+
+                //if (hasMedicine && hasDeliveryMethod)
+                //    return;
 
                 if (!hasMedicine)
                 {
                     await SeedDataFromJson<Medicine, int>("Medicines.json", _dbContext.Medicines);
-                    await _dbContext.SaveChangesAsync();
                 }
+
+                if (!hasDeliveryMethod)
+                {
+                    await SeedDataFromJson<DelivryMethod, int>("delivery.json", _dbContext.Set<DelivryMethod>());
+                } 
+
+                await _dbContext.SaveChangesAsync();
 
             }
             catch (Exception ex)

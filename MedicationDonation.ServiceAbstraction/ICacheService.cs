@@ -11,5 +11,6 @@ namespace ServiceAbstraction
         Task<string?> GetAsync(string Cachekey);
 
         Task SetAsync(string Cachekey, object Cachevalue, TimeSpan TimeToLive);
+       
     }
 }

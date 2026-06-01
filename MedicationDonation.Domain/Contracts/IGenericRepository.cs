@@ -25,5 +25,8 @@ namespace Domain.Contracts
         void Remove(TEntity entity);
 
         Task<int> CountAsync(ISpecifications<TEntity, TKey> specifications);
+
+        Task<TEntity?> GetEntityWithSpecAsync(ISpecifications<TEntity, TKey> specifications);
+
     }
 }

@@ -4,12 +4,12 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Domain.Entities.Enums.BasketModule
+namespace Domain.BasketModule
 {
     public class BasketItem
     {
         public int Id { get; set; }
-
+        public decimal Price { get; set; } = 10;
         public string MedicinName { get; set; } = default!;
 
         public string PictureUrl { get; set; } = default!;

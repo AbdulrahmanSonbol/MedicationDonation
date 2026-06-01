@@ -1,4 +1,5 @@
 ﻿using Shared;
+using Shared.CommonResult;
 using Shared.DataTransferObject.MedicineDTO;
 using System;
 using System.Collections.Generic;
@@ -12,7 +13,7 @@ namespace ServiceAbstraction
     {
         Task<PaginatedResult<MedicineReadDto>> GetAllMedicineAsync(MedicineQueryParams queryParams);
 
-        Task<MedicineReadDto> GetMedicineByIdAsync(int id);
+        Task<Result<MedicineReadDto>> GetMedicineByIdAsync(int id);
 
         Task<bool> CreateMedicineAsync(MedicineCreateDto medicineCreateDto);
 

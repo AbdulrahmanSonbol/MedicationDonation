@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace Presistance.Data.Configrations
 {
-    internal class MedicineConfigrations : IEntityTypeConfiguration<Medicine>
+    public class MedicineConfigrations : IEntityTypeConfiguration<Medicine>
     {
         public void Configure(EntityTypeBuilder<Medicine> builder)
         {
@@ -46,7 +46,7 @@ namespace Presistance.Data.Configrations
                .IsRequired();
 
             builder.Property(M => M.IsDeleted)
-                .HasDefaultValue("false");
+                .HasDefaultValue(false);
 
         }
     }

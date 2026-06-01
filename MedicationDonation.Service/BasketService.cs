@@ -1,6 +1,6 @@
 ﻿using AutoMapper;
+using Domain.BasketModule;
 using Domain.Contracts;
-using Domain.Entities.Enums.BasketModule;
 using Service.Exceptions;
 using ServiceAbstraction;
 using Shared.DataTransferObject.BasketDTOs;

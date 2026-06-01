@@ -5,6 +5,7 @@ using Service.Exceptions;
 using Service.Specifications;
 using ServiceAbstraction;
 using Shared;
+using Shared.CommonResult;
 using Shared.DataTransferObject.MedicineDTO;
 using System;
 using System.Collections.Generic;
@@ -61,14 +62,13 @@ namespace Service
             return new PaginatedResult<MedicineReadDto>(queryParams.PageIndex, DataToReturn.Count(), CountOfAllMedicines, DataToReturn);
         }
 
-        public async Task<MedicineReadDto> GetMedicineByIdAsync(int id) 
+        public async Task<Result<MedicineReadDto>> GetMedicineByIdAsync(int id) 
         {
             var Spec = new AvailableMedicineSpecification(id);
             var medicine = await _unitOfWork.GetRepository<Medicine, int>().GetByIdAsync(Spec);
 
             if (medicine is null)
-                throw new MedicineNotFoundException(id);
-
+                return Error.NotFound("Product.NotFound", $"Product With Id {id} is not found");
             return _mapper.Map<MedicineReadDto>(medicine);
         }
 

@@ -1,5 +1,6 @@
 ﻿using Domain.Entities.Enums;
 using Domain.Entities.MedicationModule;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
@@ -18,7 +19,7 @@ namespace Presentation.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    public class MedicineController : ControllerBase
+    public class MedicineController : ApiBaseController
     {
         private readonly IMedicineService _medicineService;
 
@@ -27,6 +28,7 @@ namespace Presentation.Controllers
             _medicineService = medicineService;
         }
 
+        [Authorize]
         [HttpGet]
         [RedisCache] 
         public async Task<ActionResult<PaginatedResult<MedicineReadDto>>> GetAllmedicines([FromQuery] MedicineQueryParams queryParams)
@@ -39,8 +41,8 @@ namespace Presentation.Controllers
         [HttpGet("{id}")]
         public async Task<ActionResult<MedicineReadDto>> GetMedicine(int id)
         {
-            var medicine = await _medicineService.GetMedicineByIdAsync(id);
-            return Ok(medicine);
+            var Result = await _medicineService.GetMedicineByIdAsync(id);
+            return HandleResult<MedicineReadDto>(Result);
         }
 
 

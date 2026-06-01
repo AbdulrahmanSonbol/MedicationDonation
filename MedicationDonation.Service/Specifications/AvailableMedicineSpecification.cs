@@ -43,7 +43,7 @@ namespace Service.Specifications
         }
 
         // get by id, not deleted
-        public AvailableMedicineSpecification(int id) : base(M => !M.IsDeleted)
+        public AvailableMedicineSpecification(int id) : base(M => M.Id == id && !M.IsDeleted)
         {
              
         }

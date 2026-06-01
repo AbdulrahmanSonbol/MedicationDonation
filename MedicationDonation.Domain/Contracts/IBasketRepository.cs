@@ -1,4 +1,4 @@
-﻿using Domain.Entities.Enums.BasketModule;
+﻿using Domain.BasketModule;
 using System;
 using System.Collections.Generic;
 using System.Linq;

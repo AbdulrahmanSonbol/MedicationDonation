@@ -1,5 +1,5 @@
-﻿using Domain.Contracts;
-using Domain.Entities.Enums.BasketModule;
+﻿using Domain.BasketModule;
+using Domain.Contracts;
 using Microsoft.Extensions.Caching.Distributed;
 using StackExchange.Redis;
 using System;

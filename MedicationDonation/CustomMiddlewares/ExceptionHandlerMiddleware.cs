@@ -50,8 +50,8 @@ namespace MedicationDonationWeb.CustomMiddlewares
 
         private static async Task HandelNotFoundEndPointAsync(HttpContext httpContext)
         {
-            if (httpContext.Response.StatusCode == StatusCodes.Status404NotFound)
-            {
+            if (httpContext.Response.StatusCode == StatusCodes.Status404NotFound && !httpContext.Response.HasStarted)
+            { 
                 var Response = new ProblemDetails()
                 {
                     Title = "Error while processing the http request - End point not found",
