@@ -13,7 +13,7 @@ namespace Presentation.Attributes
 {
     internal class RedisCacheAttribute : ActionFilterAttribute
     {
-        private readonly int _durationInMin;
+        private readonly int _durationInMin; 
 
         public RedisCacheAttribute(int DurationInMin = 7)
         {

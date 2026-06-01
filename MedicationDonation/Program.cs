@@ -62,10 +62,6 @@ namespace MedicationDonation
             // 5- Auto Mapp
 
             //builder.Services.AddAutoMapper(typeof(ServiceAssemplyReference).Assembly);
-            //builder.Services.AddAutoMapper(X => X.AddProfile<MedicineProfiles>());
-            //builder.Services.AddAutoMapper(X => X.AddProfile<BasketProfiles>());
-            //builder.Services.AddAutoMapper(X => X.AddProfile<OrderProfiles>());
-            //builder.Services.AddAutoMapper(X => X.AddProfile<DonationProfile>());
 
             builder.Services.AddAutoMapper(cfg =>
             {
@@ -89,7 +85,6 @@ namespace MedicationDonation
             // 7- IBasketRepository
             builder.Services.AddScoped<IBasketRepository, BasketRepository>();
 
-
             // 8- IBasketService
             builder.Services.AddScoped<IBasketService, BasketService>();
 
@@ -110,24 +105,6 @@ namespace MedicationDonation
             {
                 options.UseSqlServer(builder.Configuration.GetConnectionString("IdentityConnection"));
             });
-
-
-            // 13- identity services
-            //bu
-            //
-            //
-            //
-            //
-            //
-            //
-            //
-            //
-            //
-            //
-            //
-            //ilder.Services.AddIdentityCore<ApplicationUser>()
-            //    .AddRoles<IdentityRole>()
-            //    .AddEntityFrameworkStores<MedeicineIdentityDBContexts>();
 
             builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options => {
                 options.Password.RequiredLength = 8;
@@ -153,11 +130,6 @@ namespace MedicationDonation
             {
                 Options.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
                 Options.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
-
-                //Options.DefaultSignInScheme = IdentityConstants.ExternalScheme;
-
-                //Options.DefaultScheme = IdentityConstants.ApplicationScheme;
-                //Options.DefaultSignInScheme = IdentityConstants.ExternalScheme;
 
             })
             .AddJwtBearer(Options =>
@@ -242,7 +214,6 @@ namespace MedicationDonation
             builder.Services.AddScoped<IRequestService, RequestService>();
 
             
-
             // -------
             #endregion
 
